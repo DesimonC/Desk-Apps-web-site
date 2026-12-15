@@ -10,11 +10,12 @@ const sites = Object.freeze({
   'poker-compass': 'pokercompass',
   'competition-hunter': 'competition-hunter',
   songuplay: 'songuplay',
+  'city-rescue': 'cityrescue',
   'grand-prix-mayhem': 'grand-prix-mayhem',
   'spacestation-v3': 'spacestation-v3',
   'christmas-in-aisle-7': 'christmas-in-aisle-7'
 });
-const readyApps = new Set(['grand-prix-mayhem','find-it','plate-a-mate','spice-of-life','spacestation-v3','christmas-in-aisle-7']);
+const readyApps = new Set(['city-rescue','grand-prix-mayhem','find-it','plate-a-mate','spice-of-life','spacestation-v3','christmas-in-aisle-7']);
 const reply = (statusCode, data) => ({statusCode, headers: {'Content-Type': 'application/json', 'Cache-Control': 'no-store'}, body: JSON.stringify(data)});
 exports.handler = async event => {
   if (event.httpMethod !== 'GET') return reply(405, {available:false});
