@@ -15,7 +15,7 @@ const sites = Object.freeze({
   'spacestation-v3': 'spacestation-v3',
   'christmas-in-aisle-7': 'christmas-in-aisle-7'
 });
-const readyApps = new Set(['city-rescue','grand-prix-mayhem','find-it','plate-a-mate','spice-of-life','spacestation-v3','christmas-in-aisle-7']);
+const readyApps = new Set(['city-rescue','grand-prix-mayhem','find-it','plate-a-mate','spice-of-life','spacestation-v3','christmas-in-aisle-7','songuplay']);
 const reply = (statusCode, data) => ({statusCode, headers: {'Content-Type': 'application/json', 'Cache-Control': 'no-store'}, body: JSON.stringify(data)});
 exports.handler = async event => {
   if (event.httpMethod !== 'GET') return reply(405, {available:false});
