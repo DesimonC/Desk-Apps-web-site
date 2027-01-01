@@ -1,21 +1,18 @@
 // Only these confirmed public app addresses may be checked or returned.
 const sites = Object.freeze({
-  'find-it': 'find-it2',
   'chore-n-score': 'chore-n-score',
   'card-games': 'deskapps-cardgames',
   'card-magic-academy': 'card-magic-academy',
   birdsong: 'desk-apps-birdsong',
   'plate-a-mate': 'plate-a-mate',
-  'spice-of-life': 'spice-o-life',
   'poker-compass': 'pokercompass',
   'competition-hunter': 'competition-hunter',
   songuplay: 'songuplay',
   'city-rescue': 'cityrescue',
   'grand-prix-mayhem': 'grand-prix-mayhem',
   'spacestation-v3': 'spacestation-v3',
-  'christmas-in-aisle-7': 'christmas-in-aisle-7'
 });
-const readyApps = new Set(['city-rescue','grand-prix-mayhem','find-it','spice-of-life','spacestation-v3','christmas-in-aisle-7']);
+const readyApps = new Set(['city-rescue','grand-prix-mayhem','spacestation-v3']);
 const reply = (statusCode, data) => ({statusCode, headers: {'Content-Type': 'application/json', 'Cache-Control': 'no-store'}, body: JSON.stringify(data)});
 exports.handler = async event => {
   if (event.httpMethod !== 'GET') return reply(405, {available:false});
